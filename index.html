@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Karthiga Krishnan | AI & Data Science Developer</title>
+    <meta name="description" content="Portfolio of Karthiga Krishnan - AI & Data Science Developer specializing in building intelligent systems.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Lucide Icons (via CDN for simplicity, but using SVGs for production-grade feel) -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="dark-theme">
+    <!-- Scroll Progress Bar -->
+    <div id="scroll-progress"></div>
+
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <div class="hero-badge status-logo">
+                    <span class="badge-dot"></span>
+                    Available for Work
+                </div>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#hero" class="active">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button id="theme-toggle" aria-label="Toggle Theme">
+                    <i data-lucide="moon" class="theme-icon-dark"></i>
+                    <i data-lucide="sun" class="theme-icon-light"></i>
+                </button>
+                <button class="mobile-menu-btn" aria-label="Open Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero-section">
+            <div id="particles-js"></div>
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <h1 class="hero-title reveal">
+                        Hi, I'm <span class="gradient-text">Karthiga Krishnan</span>
+                    </h1>
+                    <h2 class="hero-subtitle reveal">
+                        <span id="typing-text"></span><span class="cursor">|</span>
+                    </h2>
+                    <p class="hero-tagline reveal">
+                        Building intelligent systems using AI, cloud technologies, and modern web development.
+                    </p>
+                    <div class="hero-location reveal">
+                        <i data-lucide="map-pin"></i>
+                        Tirupur, Tamil Nadu, India
+                    </div>
+                    <div class="hero-btns reveal">
+                        <a href="#projects" class="btn btn-primary">View Projects</a>
+                        <a href="KARTHIGA%20RESUME.pdf" class="btn btn-outline" download>Download Resume</a>
+                    </div>
+                </div>
+                <div class="hero-image-container reveal">
+                    <div class="profile-glow"></div>
+                    <img src="Profile.png" alt="Karthiga Krishnan" class="profile-img">
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about-section section-padding">
+            <div class="container">
+                <div class="section-header reveal">
+                    <h2 class="section-title">About Me</h2>
+                    <p class="section-subtitle">A glimpse into my journey and aspirations.</p>
+                </div>
+                <div class="about-grid">
+                    <div class="about-card glass-card reveal">
+                        <div class="card-icon">
+                            <i data-lucide="user"></i>
+                        </div>
+                        <h3>Who I Am</h3>
+                        <p>I am a pre-final year B.Tech student specializing in <strong>Artificial Intelligence and Data Science</strong> at Jai Shriram Engineering College with a CGPA of <strong>9.08</strong>.</p>
+                        <p>I enjoy building intelligent systems that combine AI, automation, and modern web technologies.</p>
+                    </div>
+                    <div class="about-card glass-card reveal">
+                        <div class="card-icon">
+                            <i data-lucide="code"></i>
+                        </div>
+                        <h3>What I Do</h3>
+                        <p>My interests include machine learning, UI/UX design, cloud computing, and building applications that solve real-world problems.</p>
+                        <p>I strive for clean code and exceptional user experiences in every project I undertake.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills-section section-padding">
+            <div class="container">
+                <div class="section-header reveal">
+                    <h2 class="section-title">My Technical Arsenal</h2>
+                    <p class="section-subtitle">Technologies and tools I work with.</p>
+                </div>
+                <div class="skills-grid">
+                    <!-- Programming -->
+                    <div class="skill-category glass-card reveal">
+                        <h3>Programming</h3>
+                        <div class="skill-list">
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>Python</span>
+                                    <span>90%</span>
+                                </div>
+                                <div class="skill-bar"><div class="skill-progress" data-width="90"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>Java</span>
+                                    <span>80%</span>
+                                </div>
+                                <div class="skill-bar"><div class="skill-progress" data-width="80"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>JavaScript</span>
+                                    <span>85%</span>
+                                </div>
+                                <div class="skill-bar"><div class="skill-progress" data-width="85"></div></div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Frontend -->
+                    <div class="skill-category glass-card reveal">
+                        <h3>Frontend</h3>
+                        <div class="skill-list">
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>HTML / CSS</span>
+                                    <span>95%</span>
+                                </div>
+                                <div class="skill-bar"><div class="skill-progress" data-width="95"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>React.js</span>
+                                    <span>85%</span>
+                                </div>
+                                <div class="skill-bar"><div class="skill-progress" data-width="85"></div></div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Tools & DB -->
+                    <div class="skill-category glass-card reveal">
+                        <h3>Tools & Database</h3>
+                        <div class="skill-list">
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>MySQL</span>
+                                    <span>80%</span>
+                                </div>
+                                <div class="skill-bar"><div class="skill-progress" data-width="80"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>Figma</span>
+                                    <span>75%</span>
+                                </div>
+                                <div class="skill-bar"><div class="skill-progress" data-width="75"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>Git</span>
+                                    <span>85%</span>
+                                </div>
+                                <div class="skill-bar"><div class="skill-progress" data-width="85"></div></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects-section section-padding">
+            <div class="container">
+                <div class="section-header reveal">
+                    <h2 class="section-title">Featured Projects</h2>
+                    <p class="section-subtitle">Real-world solutions built with AI and modern tech.</p>
+                </div>
+                <div class="projects-grid">
+                    <!-- Project 1 -->
+                    <div class="project-card glass-card reveal">
+                        <div class="project-img-placeholder">
+                            <i data-lucide="eye"></i>
+                        </div>
+                        <div class="project-content">
+                            <h3>AI Object Detection with Audio Feedback</h3>
+                            <p>Real-time object detection system that converts detected objects into audio feedback for visually impaired users.</p>
+                            <div class="project-tech">
+                                <span>Python</span>
+                                <span>TensorFlow</span>
+                                <span>OpenCV</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/Karthigakrishnan" class="project-btn" target="_blank">
+                                    <i data-lucide="github"></i> Repository
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Project 2 -->
+                    <div class="project-card glass-card reveal">
+                        <div class="project-img-placeholder">
+                            <i data-lucide="smile"></i>
+                        </div>
+                        <div class="project-content">
+                            <h3>Emotion-Adaptive User Interface</h3>
+                            <p>User interface that adapts based on user emotions and gestures, enhancing user interaction through AI.</p>
+                            <div class="project-tech">
+                                <span>JavaScript</span>
+                                <span>Deep Learning</span>
+                                <span>React</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/Karthigakrishnan" class="project-btn" target="_blank">
+                                    <i data-lucide="github"></i> Repository
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Project 3 -->
+                    <div class="project-card glass-card reveal">
+                        <div class="project-img-placeholder">
+                            <i data-lucide="alert-triangle"></i>
+                        </div>
+                        <div class="project-content">
+                            <h3>Drowsiness Detection for Drivers</h3>
+                            <p>OpenCV-based computer vision system detecting driver fatigue through real-time eye tracking.</p>
+                            <div class="project-tech">
+                                <span>OpenCV</span>
+                                <span>Python</span>
+                                <span>Dlib</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/Karthigakrishnan" class="project-btn" target="_blank">
+                                    <i data-lucide="github"></i> Repository
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Project 4 -->
+                    <div class="project-card glass-card reveal">
+                        <div class="project-img-placeholder">
+                            <i data-lucide="package"></i>
+                        </div>
+                        <div class="project-content">
+                            <h3>Inventory Management System</h3>
+                            <p>Web-based CRUD inventory tracking system with real-time stock monitoring and reporting.</p>
+                            <div class="project-tech">
+                                <span>HTML/CSS</span>
+                                <span>JS</span>
+                                <span>MySQL</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/Karthigakrishnan" class="project-btn" target="_blank">
+                                    <i data-lucide="github"></i> Repository
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section id="experience" class="experience-section section-padding">
+            <div class="container">
+                <div class="section-header reveal">
+                    <h2 class="section-title">Professional Journey</h2>
+                    <p class="section-subtitle">Internships and training experiences.</p>
+                </div>
+                <div class="timeline">
+                    <!-- Item 1 -->
+                    <div class="timeline-item reveal">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content glass-card">
+                            <span class="timeline-date">Jun 2025</span>
+                            <h3>MERN Stack Internship</h3>
+                            <p class="timeline-org">Tech Jose, Kalapatti</p>
+                            <p>Focusing on building scalable web applications using MongoDB, Express, React, and Node.js.</p>
+                        </div>
+                    </div>
+                    <!-- Item 2 -->
+                    <div class="timeline-item reveal">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content glass-card">
+                            <span class="timeline-date">Jun 2025</span>
+                            <h3>Graphic Design Internship</h3>
+                            <p class="timeline-org">CodeAlpha, Lucknow</p>
+                            <p>Creating visual assets and enhancing UI/UX principles for digital products.</p>
+                        </div>
+                    </div>
+                    <!-- Item 3 -->
+                    <div class="timeline-item reveal">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content glass-card">
+                            <span class="timeline-date">Jan 2025</span>
+                            <h3>Full Stack Development Training</h3>
+                            <p class="timeline-org">Live Stream Technologies, Coimbatore</p>
+                            <p>Intensive training in modern web technologies including React, Node, and MongoDB.</p>
+                        </div>
+                    </div>
+                    <!-- Item 4 -->
+                    <div class="timeline-item reveal">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content glass-card">
+                            <span class="timeline-date">Aug 2024</span>
+                            <h3>AI-IoT Training</h3>
+                            <p class="timeline-org">TechPro Solutions, Coimbatore</p>
+                            <p>Training in AI-IoT integration using Python and Raspberry Pi for smart systems.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Certifications Section -->
+        <section id="certifications" class="certifications-section section-padding">
+            <div class="container">
+                <div class="section-header reveal">
+                    <h2 class="section-title">Certifications</h2>
+                    <p class="section-subtitle">Academic and professional recognitions.</p>
+                </div>
+                <div class="cert-grid">
+                    <div class="cert-card glass-card reveal">
+                        <i data-lucide="award"></i>
+                        <h3>NPTEL Cloud Computing – Elite</h3>
+                    </div>
+                    <div class="cert-card glass-card reveal">
+                        <i data-lucide="award"></i>
+                        <h3>NPTEL Blockchain and its Applications</h3>
+                    </div>
+                    <div class="cert-card glass-card reveal">
+                        <i data-lucide="award"></i>
+                        <h3>Structural Programming in C</h3>
+                    </div>
+                    <div class="cert-card glass-card reveal">
+                        <i data-lucide="award"></i>
+                        <h3>Python for Data Science</h3>
+                    </div>
+                    <div class="cert-card glass-card reveal">
+                        <i data-lucide="award"></i>
+                        <h3>Masterclass in Data Analytics</h3>
+                    </div>
+                    <div class="cert-card glass-card reveal">
+                        <i data-lucide="award"></i>
+                        <h3>Google Cloud Computing Foundations & Gen AI</h3>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section section-padding">
+            <div class="container">
+                <div class="section-header reveal">
+                    <h2 class="section-title">Get In Touch</h2>
+                    <p class="section-subtitle">Let's build something intelligent together.</p>
+                </div>
+                <div class="contact-grid">
+                    <div class="contact-info reveal">
+                        <div class="glass-card">
+                            <h3>Contact Information</h3>
+                            <div class="info-item">
+                                <i data-lucide="mail"></i>
+                                <a href="mailto:karthigakrishnan346@gmail.com">karthigakrishnan346@gmail.com</a>
+                            </div>
+                            <div class="social-links">
+                                <a href="https://github.com/Karthigakrishnan" target="_blank" class="social-btn">
+                                    <i data-lucide="github"></i>
+                                </a>
+                                <a href="https://www.linkedin.com/in/karthiga-krishnan-5391192a4/" target="_blank" class="social-btn">
+                                    <i data-lucide="linkedin"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="contact-form reveal">
+                        <form id="portfolio-form" class="glass-card">
+                            <div class="form-group">
+                                <label for="name">Name</label>
+                                <input type="text" id="name" placeholder="Your Name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email</label>
+                                <input type="email" id="email" placeholder="Your Email" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="message">Message</label>
+                                <textarea id="message" rows="5" placeholder="Your Message" required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary w-full">Send Message</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-divider"></div>
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <div class="hero-badge status-logo">
+                        <span class="badge-dot"></span>
+                        Available for Work
+                    </div>
+                </div>
+                <p>&copy; 2026 Karthiga Krishnan. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <button id="back-to-top" aria-label="Back to Top">
+        <i data-lucide="arrow-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+    <script>
+        // Initialize Lucide icons
+        lucide.createIcons();
+    </script>
+</body>
+</html>
